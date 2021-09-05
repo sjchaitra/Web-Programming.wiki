@@ -8,14 +8,13 @@ Welcome to Web Programming Wiki!
 2. To clone the remote repository to the local machine copy paste the 'Git clone using HTTPS' link.
   Right click on the file explorer where you want to clone the repository -> Git Bash here-> In the command prompt -> git clone **insert the copied url  
   here**
-![Git clone](Documentation/Git clone.PNG)
+![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/Git%20clone.PNG)
 3. Create two directories, Source and Documentation in the repository and create an index.html file in the source directory
-![](Documentation/Directory creation.PNG)
+![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/Directory%20creation.PNG)
 4.Create a new branch,'icp1_branch' from the WebStorm IDE and checkout to this newly created branch from the webstorm IDE.
 5.Commit the changes and push the code to the remote branch using GitHub Desktop tool.
 6. A pull request is created to merge the code from the icp1_branch to the main branch.
-![](Documentation/merged pr.PNG)
-
+![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/merged%20pr.PNG)
 
 
 
