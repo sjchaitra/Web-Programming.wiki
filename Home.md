@@ -20,6 +20,9 @@ Welcome to Web Programming Wiki!
 6.A pull request is created to merge the code from the icp1_branch to the main branch.
 ![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/merged%20pr.PNG)
 
+7. A new issue has been created with checkboxes to subtask each task and can be checked-off when completed.
+
+
 
 
 
