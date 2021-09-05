@@ -22,6 +22,8 @@ Welcome to Web Programming Wiki!
 
 7. A new issue has been created with checkboxes to subtask each task and can be checked-off when completed.
 
+8. The angular repository https://github.com/angular/angular is forked into the git hub account.
+
 
 
 
