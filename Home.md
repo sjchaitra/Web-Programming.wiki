@@ -6,6 +6,7 @@ Welcome to Web Programming Wiki!
 1.Signup to the git account and create a new repository 'Web-Programming'
 ![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/NewRepo.PNG)
 
+
 2.To clone the remote repository to the local machine copy paste the 'Git clone using HTTPS' link.
   Right click on the file explorer where you want to clone the repository -> Git Bash here-> In the command prompt -> git clone **insert-copied-url**
 ![](https://github.com/sjchaitra/Web-Programming/blob/1fb2ab7b4b03845611a9180c951d1f8ddd68ab50/Documentation/Git%20clone.PNG)
